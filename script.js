@@ -28,7 +28,7 @@ const productos = [
       { texto: 'Tipo: montura completa', icono: '🔲' },
       { texto: 'Unisex, ligero, incluye estuche y paño', icono: '🧴' }
     ],
-    precio: 'RD$1,000'
+    precio: 'RD$650'
   },
   {
     id: 'estilo-02',
@@ -50,7 +50,7 @@ const productos = [
       { texto: 'Tipo: media montura', icono: '🔲' },
       { texto: 'Cristales claros anti luz azul', icono: '🛡️' }
     ],
-    precio: 'RD$1,000'
+    precio: 'RD$650'
   },
   {
     id: 'estilo-03',
@@ -72,7 +72,7 @@ const productos = [
       { texto: 'Tipo: media montura', icono: '🔲' },
       { texto: 'Cristales claros anti luz azul', icono: '🛡️' }
     ],
-    precio: 'RD$1,000'
+    precio: 'RD$650'
   },
   {
     id: 'estilo-04',
@@ -94,7 +94,7 @@ const productos = [
       { texto: 'Tipo: montura completa', icono: '🔲' },
       { texto: 'Cristales claros anti luz azul', icono: '🛡️' }
     ],
-    precio: 'RD$1,000'
+    precio: 'RD$650'
   },
   {
     id: 'estilo-05',
@@ -116,7 +116,7 @@ const productos = [
       { texto: 'Tipo: montura completa', icono: '🔲' },
       { texto: 'Cristales claros anti luz azul', icono: '🛡️' }
     ],
-    precio: 'RD$1,000'
+    precio: 'RD$650'
   }
 ];
 
